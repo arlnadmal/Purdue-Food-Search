@@ -15,6 +15,14 @@ This program also checks if the name of a meal served contains any disliked food
 a page that contains all your favorite foods currently being served along with the dining hall serving each of them.
 It gets the nutrition information for each meal from the API and links each meal to a page that displays this information.
 
+| Class | Role                                                                          |
+|---|-------------------------------------------------------------------------------|
+| Main | Runs the whole program and opens the HTML page in the browser.                |
+| DiningAPIClient | Communicates with the API and parses the response.                            |
+| PageGenerator | Generates the HTML pages.                                                     |
+| Matcher | Provides a comparison method to determine if an item is a match for the user. |
+| Tags | Provides methods to aid in creating HTML pages.                               |
+
 ## Tech Stack
  - Language: Java
  - Build Tool: Maven
