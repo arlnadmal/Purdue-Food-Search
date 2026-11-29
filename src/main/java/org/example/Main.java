@@ -24,7 +24,7 @@ public class Main {
             PageGenerator.endLoc();
         }
         PageGenerator.close();
-        
+
         // generate all other html pages
         PageGenerator.generateFavorites();
         PageGenerator.generateDislikes();
