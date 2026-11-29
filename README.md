@@ -61,6 +61,8 @@ It gets the nutrition information for each meal from the API and links each meal
  - [x] Generate HTML page for nutrition facts for each menu item
  - [x] Hyperlink all menu items to HTML pages displaying their respective nutrition facts
  - [x] Add Makefile
+ - [ ] Add ability to manipulate favorites and dislikes from HTML page
+ - [ ] Improve the aesthetics of the pages
 
 ## Demo
-Demo Video Link: 
+Demo Video Link: https://drive.google.com/file/d/1Iw59PIbwWJcjqMNKmc96cAdO4hR9xbEV/view?usp=sharing
